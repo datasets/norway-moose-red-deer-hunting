@@ -1,0 +1,1022 @@
+{
+  "name": "norway-moose-red-deer-hunting",
+  "title": "Moose, Red Deer and Reindeer Hunting in Norway",
+  "description": "How many moose, red deer and wild reindeer hunters shoot in Norway each season, going back to 1889, by county, age and sex. They now take about 50,000 red deer a season, almost twice the number of moose.",
+  "keywords": [
+    "moose hunting norway",
+    "red deer hunting norway",
+    "moose shot per year",
+    "norway hunting statistics",
+    "wild reindeer hunting",
+    "deer harvest by county",
+    "elgjakt statistikk",
+    "hjortejakt felte dyr"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.ssb.no/en/diverse/lisens"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Statistics Norway, tables 06036 and 03432: Moose felled",
+      "path": "https://www.ssb.no/en/statbank/table/06036"
+    },
+    {
+      "title": "Statistics Norway, tables 06037 and 03434: Felled red deer",
+      "path": "https://www.ssb.no/en/statbank/table/06037"
+    },
+    {
+      "title": "Statistics Norway, table 08528: Felled wild reindeer",
+      "path": "https://www.ssb.no/en/statbank/table/08528"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 460,
+    "gate": {
+      "minRows": 312,
+      "key": [
+        "species",
+        "start_year"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "start_year",
+      "resources": {
+        "data/by-age-sex.csv": {
+          "minRows": 726,
+          "key": [
+            "species",
+            "start_year",
+            "age",
+            "sex"
+          ],
+          "dateField": "start_year",
+          "maxKeyLoss": 0
+        },
+        "data/by-county.csv": {
+          "minRows": 5065,
+          "key": [
+            "species",
+            "start_year",
+            "county_code"
+          ],
+          "dateField": "start_year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/national.csv",
+      "name": "national",
+      "title": "Animals shot in Norway by species and season",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "species",
+          "start_year"
+        ],
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Moose (Alces alces), Red deer (Cervus elaphus) or Wild reindeer (Rangifer tarandus).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Moose",
+                "Red deer",
+                "Wild reindeer"
+              ]
+            }
+          },
+          {
+            "name": "season",
+            "type": "string",
+            "description": "Hunting season, 1 April to 31 March. Almost all the hunting is in autumn.",
+            "constraints": {
+              "required": true,
+              "pattern": "[0-9]{4}-[0-9]{4}"
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "Year the season began.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "animals_shot",
+            "type": "integer",
+            "description": "Number of animals shot in the whole country.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Final or preliminary. Statistics Norway publishes preliminary moose and red deer figures in March and says final ones follow about ten weeks later; for 2025-2026 they had not appeared by December 2026.",
+            "constraints": {
+              "enum": [
+                "final",
+                "preliminary"
+              ]
+            }
+          },
+          {
+            "name": "coverage",
+            "type": "string",
+            "description": "legal hunting: animals shot in the ordinary hunt. all known deaths: before 1952 the count also includes animals known to have been killed illegally or in accidents.",
+            "constraints": {
+              "enum": [
+                "legal hunting",
+                "all known deaths"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-age-sex.csv",
+      "name": "by-age-sex",
+      "title": "Animals shot by species, season, age and sex, without totals",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "species",
+          "start_year",
+          "age",
+          "sex"
+        ],
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Moose (Alces alces), Red deer (Cervus elaphus) or Wild reindeer (Rangifer tarandus).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Moose",
+                "Red deer",
+                "Wild reindeer"
+              ]
+            }
+          },
+          {
+            "name": "season",
+            "type": "string",
+            "description": "Hunting season, 1 April to 31 March. Almost all the hunting is in autumn.",
+            "constraints": {
+              "required": true,
+              "pattern": "[0-9]{4}-[0-9]{4}"
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "Year the season began.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Calf (under one year), Yearling (about one and a half) or Older.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Calf",
+                "Yearling",
+                "Older"
+              ]
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Male or Female.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Male",
+                "Female"
+              ]
+            }
+          },
+          {
+            "name": "animals_shot",
+            "type": "integer",
+            "description": "Number of animals shot. No total rows, so the rows can be added up.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-county.csv",
+      "name": "by-county",
+      "title": "Moose and red deer shot by season and county",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "species",
+          "start_year",
+          "county_code"
+        ],
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Moose (Alces alces) or Red deer (Cervus elaphus).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Moose",
+                "Red deer"
+              ]
+            }
+          },
+          {
+            "name": "season",
+            "type": "string",
+            "description": "Hunting season, 1 April to 31 March. Almost all the hunting is in autumn.",
+            "constraints": {
+              "required": true,
+              "pattern": "[0-9]{4}-[0-9]{4}"
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "Year the season began.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "county_code",
+            "type": "string",
+            "description": "Statistics Norway's county number. It changes when a county is merged or split.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "county",
+            "type": "string",
+            "description": "County as it existed that season. Counties were merged in 2018 and 2020, and some split again in 2024.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "The county of 2020–2023 that this one belongs to. Add up by area to compare seasons across the mergers.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "animals_shot",
+            "type": "integer",
+            "description": "Number of animals shot in the county. Blank for moose in 1974-1975, where Statistics Norway's table repeats the next season's figures.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Final or preliminary. Statistics Norway publishes preliminary moose and red deer figures in March and says final ones follow about ten weeks later; for 2025-2026 they had not appeared by December 2026.",
+            "constraints": {
+              "enum": [
+                "final",
+                "preliminary"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "moose-and-red-deer",
+      "title": "Norway's hunters now shoot 50,000 red deer a season, almost twice the number of moose",
+      "description": "Animals shot in each hunting season; the year is when the season began. A century ago hunters took under 200 red deer a year. Red deer passed moose for good around 2009 and reached a record 54,000 in 2024–25. Moose peaked at 39,000 in 1999–2000. Before 1952 the counts include animals known to have died in other ways.",
+      "resources": [
+        "national"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "species",
+              "oneOf": [
+                "Red deer",
+                "Moose",
+                "Wild reindeer"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.animals_shot) && datum.animals_shot !== ''"
+          },
+          {
+            "calculate": "isDate(datum.start_year) ? utcyear(datum.start_year) : toNumber(datum.start_year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.animals_shot) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.species === 'Red deer' ? 'Red deer' : datum.species === 'Moose' ? 'Moose' : datum.species === 'Wild reindeer' ? 'Wild reindeer' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'Red deer' ? 0 : datum.lab === 'Moose' ? 0 : datum.lab === 'Wild reindeer' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "zero": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Animals shot",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 60000
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Red deer",
+                    "Moose",
+                    "Wild reindeer"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Species"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Animals shot",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Animals shot",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 60000
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Red deer",
+                    "Moose",
+                    "Wild reindeer"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "x",
+                    "as": "lastx"
+                  }
+                ],
+                "groupby": [
+                  "lab"
+                ]
+              },
+              {
+                "filter": "datum.x - datum.lastx == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "middle",
+              "dx": 7,
+              "dy": {
+                "expr": "datum.ldy"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Animals shot",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 60000
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "lab"
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Red deer",
+                    "Moose",
+                    "Wild reindeer"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "moose-north-south",
+      "title": "Moose hunting has fallen by two-thirds in Norway's south since 1999, but doubled in the north",
+      "description": "Moose shot each season, by part of the country. In the south, from Agder to Østfold, the number fell from 18,000 in 1999–2000 to under 6,000 in 2025–26. In Nordland, Troms and Finnmark it rose from 3,000 to almost 7,000. The west coast, where very few moose are shot, is left out. There are no county figures for 1974–75.",
+      "resources": [
+        "by-county"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "datum.species === 'Moose' && isValid(datum.animals_shot) && datum.animals_shot !== ''"
+          },
+          {
+            "calculate": "indexof(['Agder', 'Vestfold og Telemark', 'Viken', 'Oslo'], datum.area) >= 0 ? 'South' : indexof(['Innlandet', 'Trøndelag'], datum.area) >= 0 ? 'Middle' : indexof(['Nordland', 'Troms og Finnmark'], datum.area) >= 0 ? 'North' : 'West'",
+            "as": "part"
+          },
+          {
+            "calculate": "toNumber(datum.animals_shot)",
+            "as": "a"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "a",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "start_year",
+              "part"
+            ]
+          },
+          {
+            "filter": {
+              "field": "part",
+              "oneOf": [
+                "South",
+                "Middle",
+                "North"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.n) && datum.n !== ''"
+          },
+          {
+            "calculate": "isDate(datum.start_year) ? utcyear(datum.start_year) : toNumber(datum.start_year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.n) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.part === 'South' ? 'South' : datum.part === 'Middle' ? 'Innlandet and Trøndelag' : datum.part === 'North' ? 'North' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'South' ? 0 : datum.lab === 'Innlandet and Trøndelag' ? 0 : datum.lab === 'North' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "filter": "datum.x >= 1952"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "domainMin": 1952
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Moose shot",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "South",
+                    "Innlandet and Trøndelag",
+                    "North"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Part of Norway"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Moose shot",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Moose shot",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "South",
+                    "Innlandet and Trøndelag",
+                    "North"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "x",
+                    "as": "lastx"
+                  }
+                ],
+                "groupby": [
+                  "lab"
+                ]
+              },
+              {
+                "filter": "datum.x - datum.lastx == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "middle",
+              "dx": 7,
+              "dy": {
+                "expr": "datum.ldy"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Moose shot",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "lab"
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "South",
+                    "Innlandet and Trøndelag",
+                    "North"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "red-deer-by-county",
+      "title": "Half of Norway's red deer are shot in one county: Vestland, with over 24,000 in 2025–26",
+      "description": "Red deer shot in the 2025–26 season, by county. Vestland, the fjord country around Bergen, and its neighbour Møre og Romsdal together account for seven in ten. The deer are now hunted well beyond the west coast: Agder, in the far south, had almost 1,900, up from 71 in 1999–2000. None were shot in Oslo, Troms or Finnmark.",
+      "resources": [
+        "by-county"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 24
+        },
+        "transform": [
+          {
+            "filter": "datum.species === 'Red deer' && toNumber(datum.start_year) == 2025 && toNumber(datum.animals_shot) > 0"
+          },
+          {
+            "filter": "isValid(datum.animals_shot) && datum.animals_shot !== ''"
+          },
+          {
+            "calculate": "(toNumber(datum.animals_shot)) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.county",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "lab",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 220,
+              "labelFontSize": 12
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Red deer shot, 2025–26",
+            "axis": {
+              "tickCount": 6,
+              "grid": false
+            },
+            "scale": {
+              "domainMax": 27000
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": {
+                    "field": "lab",
+                    "oneOf": [
+                      "Vestland"
+                    ]
+                  },
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "County"
+                },
+                {
+                  "field": "v",
+                  "title": "Red deer shot, 2025–26",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": {
+                "expr": "datum.v < 0 ? 'right' : 'left'"
+              },
+              "dx": {
+                "expr": "datum.v < 0 ? -5 : 5"
+              },
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

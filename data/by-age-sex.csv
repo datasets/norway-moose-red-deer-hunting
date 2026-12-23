@@ -1,0 +1,727 @@
+species,season,start_year,age,sex,animals_shot
+Moose,1986-1987,1986,Calf,Male,4098
+Moose,1986-1987,1986,Calf,Female,3552
+Moose,1986-1987,1986,Yearling,Male,3806
+Moose,1986-1987,1986,Yearling,Female,2298
+Moose,1986-1987,1986,Older,Male,6889
+Moose,1986-1987,1986,Older,Female,4868
+Moose,1987-1988,1987,Calf,Male,4094
+Moose,1987-1988,1987,Calf,Female,3605
+Moose,1987-1988,1987,Yearling,Male,3672
+Moose,1987-1988,1987,Yearling,Female,2327
+Moose,1987-1988,1987,Older,Male,6990
+Moose,1987-1988,1987,Older,Female,4511
+Moose,1988-1989,1988,Calf,Male,3967
+Moose,1988-1989,1988,Calf,Female,3468
+Moose,1988-1989,1988,Yearling,Male,4162
+Moose,1988-1989,1988,Yearling,Female,2497
+Moose,1988-1989,1988,Older,Male,6649
+Moose,1988-1989,1988,Older,Female,4229
+Moose,1989-1990,1989,Calf,Male,4085
+Moose,1989-1990,1989,Calf,Female,3551
+Moose,1989-1990,1989,Yearling,Male,4300
+Moose,1989-1990,1989,Yearling,Female,2570
+Moose,1989-1990,1989,Older,Male,7397
+Moose,1989-1990,1989,Older,Female,4224
+Moose,1990-1991,1990,Calf,Male,4548
+Moose,1990-1991,1990,Calf,Female,4082
+Moose,1990-1991,1990,Yearling,Male,4808
+Moose,1990-1991,1990,Yearling,Female,2923
+Moose,1990-1991,1990,Older,Male,8104
+Moose,1990-1991,1990,Older,Female,4376
+Moose,1991-1992,1991,Calf,Male,5099
+Moose,1991-1992,1991,Calf,Female,4351
+Moose,1991-1992,1991,Yearling,Male,5862
+Moose,1991-1992,1991,Yearling,Female,3831
+Moose,1991-1992,1991,Older,Male,8105
+Moose,1991-1992,1991,Older,Female,4805
+Moose,1992-1993,1992,Calf,Male,5367
+Moose,1992-1993,1992,Calf,Female,4708
+Moose,1992-1993,1992,Yearling,Male,7015
+Moose,1992-1993,1992,Yearling,Female,4337
+Moose,1992-1993,1992,Older,Male,8593
+Moose,1992-1993,1992,Older,Female,5125
+Moose,1993-1994,1993,Calf,Male,5893
+Moose,1993-1994,1993,Calf,Female,5156
+Moose,1993-1994,1993,Yearling,Male,6999
+Moose,1993-1994,1993,Yearling,Female,5136
+Moose,1993-1994,1993,Older,Male,9240
+Moose,1993-1994,1993,Older,Female,6556
+Moose,1994-1995,1994,Calf,Male,6043
+Moose,1994-1995,1994,Calf,Female,5477
+Moose,1994-1995,1994,Yearling,Male,6327
+Moose,1994-1995,1994,Yearling,Female,4337
+Moose,1994-1995,1994,Older,Male,8889
+Moose,1994-1995,1994,Older,Female,6328
+Moose,1995-1996,1995,Calf,Male,5502
+Moose,1995-1996,1995,Calf,Female,5085
+Moose,1995-1996,1995,Yearling,Male,6401
+Moose,1995-1996,1995,Yearling,Female,4297
+Moose,1995-1996,1995,Older,Male,7501
+Moose,1995-1996,1995,Older,Female,5169
+Moose,1996-1997,1996,Calf,Male,5610
+Moose,1996-1997,1996,Calf,Female,5164
+Moose,1996-1997,1996,Yearling,Male,6072
+Moose,1996-1997,1996,Yearling,Female,4207
+Moose,1996-1997,1996,Older,Male,7419
+Moose,1996-1997,1996,Older,Female,5669
+Moose,1997-1998,1997,Calf,Male,6198
+Moose,1997-1998,1997,Calf,Female,5692
+Moose,1997-1998,1997,Yearling,Male,5976
+Moose,1997-1998,1997,Yearling,Female,4229
+Moose,1997-1998,1997,Older,Male,7806
+Moose,1997-1998,1997,Older,Female,6158
+Moose,1998-1999,1998,Calf,Male,6410
+Moose,1998-1999,1998,Calf,Female,6065
+Moose,1998-1999,1998,Yearling,Male,6312
+Moose,1998-1999,1998,Yearling,Female,4651
+Moose,1998-1999,1998,Older,Male,7945
+Moose,1998-1999,1998,Older,Female,6574
+Moose,1999-2000,1999,Calf,Male,6487
+Moose,1999-2000,1999,Calf,Female,6272
+Moose,1999-2000,1999,Yearling,Male,6511
+Moose,1999-2000,1999,Yearling,Female,4821
+Moose,1999-2000,1999,Older,Male,8454
+Moose,1999-2000,1999,Older,Female,6878
+Moose,2000-2001,2000,Calf,Male,6520
+Moose,2000-2001,2000,Calf,Female,6071
+Moose,2000-2001,2000,Yearling,Male,6396
+Moose,2000-2001,2000,Yearling,Female,4669
+Moose,2000-2001,2000,Older,Male,7765
+Moose,2000-2001,2000,Older,Female,6579
+Moose,2001-2002,2001,Calf,Male,6472
+Moose,2001-2002,2001,Calf,Female,6050
+Moose,2001-2002,2001,Yearling,Male,6233
+Moose,2001-2002,2001,Yearling,Female,4666
+Moose,2001-2002,2001,Older,Male,7680
+Moose,2001-2002,2001,Older,Female,6199
+Moose,2002-2003,2002,Calf,Male,6396
+Moose,2002-2003,2002,Calf,Female,6230
+Moose,2002-2003,2002,Yearling,Male,6478
+Moose,2002-2003,2002,Yearling,Female,4944
+Moose,2002-2003,2002,Older,Male,7542
+Moose,2002-2003,2002,Older,Female,6302
+Moose,2003-2004,2003,Calf,Male,6463
+Moose,2003-2004,2003,Calf,Female,6231
+Moose,2003-2004,2003,Yearling,Male,6403
+Moose,2003-2004,2003,Yearling,Female,5014
+Moose,2003-2004,2003,Older,Male,7579
+Moose,2003-2004,2003,Older,Female,6874
+Moose,2004-2005,2004,Calf,Male,6228
+Moose,2004-2005,2004,Calf,Female,5795
+Moose,2004-2005,2004,Yearling,Male,6236
+Moose,2004-2005,2004,Yearling,Female,4685
+Moose,2004-2005,2004,Older,Male,7355
+Moose,2004-2005,2004,Older,Female,6471
+Moose,2005-2006,2005,Calf,Male,6262
+Moose,2005-2006,2005,Calf,Female,5813
+Moose,2005-2006,2005,Yearling,Male,6021
+Moose,2005-2006,2005,Yearling,Female,4448
+Moose,2005-2006,2005,Older,Male,7299
+Moose,2005-2006,2005,Older,Female,6183
+Moose,2006-2007,2006,Calf,Male,5749
+Moose,2006-2007,2006,Calf,Female,5375
+Moose,2006-2007,2006,Yearling,Male,6328
+Moose,2006-2007,2006,Yearling,Female,4680
+Moose,2006-2007,2006,Older,Male,7042
+Moose,2006-2007,2006,Older,Female,5804
+Moose,2007-2008,2007,Calf,Male,5896
+Moose,2007-2008,2007,Calf,Female,5486
+Moose,2007-2008,2007,Yearling,Male,6058
+Moose,2007-2008,2007,Yearling,Female,4727
+Moose,2007-2008,2007,Older,Male,7520
+Moose,2007-2008,2007,Older,Female,5970
+Moose,2008-2009,2008,Calf,Male,5867
+Moose,2008-2009,2008,Calf,Female,5226
+Moose,2008-2009,2008,Yearling,Male,6289
+Moose,2008-2009,2008,Yearling,Female,4466
+Moose,2008-2009,2008,Older,Male,7839
+Moose,2008-2009,2008,Older,Female,5933
+Moose,2009-2010,2009,Calf,Male,6098
+Moose,2009-2010,2009,Calf,Female,5640
+Moose,2009-2010,2009,Yearling,Male,5993
+Moose,2009-2010,2009,Yearling,Female,4439
+Moose,2009-2010,2009,Older,Male,7755
+Moose,2009-2010,2009,Older,Female,6046
+Moose,2010-2011,2010,Calf,Male,5871
+Moose,2010-2011,2010,Calf,Female,5591
+Moose,2010-2011,2010,Yearling,Male,6422
+Moose,2010-2011,2010,Yearling,Female,4746
+Moose,2010-2011,2010,Older,Male,7748
+Moose,2010-2011,2010,Older,Female,6031
+Moose,2011-2012,2011,Calf,Male,5784
+Moose,2011-2012,2011,Calf,Female,5411
+Moose,2011-2012,2011,Yearling,Male,6399
+Moose,2011-2012,2011,Yearling,Female,4730
+Moose,2011-2012,2011,Older,Male,7945
+Moose,2011-2012,2011,Older,Female,6166
+Moose,2012-2013,2012,Calf,Male,5795
+Moose,2012-2013,2012,Calf,Female,5449
+Moose,2012-2013,2012,Yearling,Male,5640
+Moose,2012-2013,2012,Yearling,Female,4174
+Moose,2012-2013,2012,Older,Male,7720
+Moose,2012-2013,2012,Older,Female,5865
+Moose,2013-2014,2013,Calf,Male,5785
+Moose,2013-2014,2013,Calf,Female,5440
+Moose,2013-2014,2013,Yearling,Male,6067
+Moose,2013-2014,2013,Yearling,Female,4333
+Moose,2013-2014,2013,Older,Male,7574
+Moose,2013-2014,2013,Older,Female,5757
+Moose,2014-2015,2014,Calf,Male,5553
+Moose,2014-2015,2014,Calf,Female,5202
+Moose,2014-2015,2014,Yearling,Male,5862
+Moose,2014-2015,2014,Yearling,Female,3961
+Moose,2014-2015,2014,Older,Male,7286
+Moose,2014-2015,2014,Older,Female,5335
+Moose,2015-2016,2015,Calf,Male,5268
+Moose,2015-2016,2015,Calf,Female,5037
+Moose,2015-2016,2015,Yearling,Male,5429
+Moose,2015-2016,2015,Yearling,Female,3738
+Moose,2015-2016,2015,Older,Male,6838
+Moose,2015-2016,2015,Older,Female,4826
+Moose,2016-2017,2016,Calf,Male,5372
+Moose,2016-2017,2016,Calf,Female,5026
+Moose,2016-2017,2016,Yearling,Male,5264
+Moose,2016-2017,2016,Yearling,Female,3879
+Moose,2016-2017,2016,Older,Male,6792
+Moose,2016-2017,2016,Older,Female,4502
+Moose,2017-2018,2017,Calf,Male,5314
+Moose,2017-2018,2017,Calf,Female,5131
+Moose,2017-2018,2017,Yearling,Male,5542
+Moose,2017-2018,2017,Yearling,Female,3874
+Moose,2017-2018,2017,Older,Male,6908
+Moose,2017-2018,2017,Older,Female,4842
+Moose,2018-2019,2018,Calf,Male,5027
+Moose,2018-2019,2018,Calf,Female,4840
+Moose,2018-2019,2018,Yearling,Male,5171
+Moose,2018-2019,2018,Yearling,Female,3676
+Moose,2018-2019,2018,Older,Male,7030
+Moose,2018-2019,2018,Older,Female,4922
+Moose,2019-2020,2019,Calf,Male,5320
+Moose,2019-2020,2019,Calf,Female,5002
+Moose,2019-2020,2019,Yearling,Male,4671
+Moose,2019-2020,2019,Yearling,Female,3317
+Moose,2019-2020,2019,Older,Male,7195
+Moose,2019-2020,2019,Older,Female,4814
+Moose,2020-2021,2020,Calf,Male,5479
+Moose,2020-2021,2020,Calf,Female,5324
+Moose,2020-2021,2020,Yearling,Male,5196
+Moose,2020-2021,2020,Yearling,Female,3554
+Moose,2020-2021,2020,Older,Male,7105
+Moose,2020-2021,2020,Older,Female,5108
+Moose,2021-2022,2021,Calf,Male,4952
+Moose,2021-2022,2021,Calf,Female,4834
+Moose,2021-2022,2021,Yearling,Male,4899
+Moose,2021-2022,2021,Yearling,Female,3287
+Moose,2021-2022,2021,Older,Male,6672
+Moose,2021-2022,2021,Older,Female,4634
+Moose,2022-2023,2022,Calf,Male,4906
+Moose,2022-2023,2022,Calf,Female,4758
+Moose,2022-2023,2022,Yearling,Male,4248
+Moose,2022-2023,2022,Yearling,Female,2823
+Moose,2022-2023,2022,Older,Male,6345
+Moose,2022-2023,2022,Older,Female,4407
+Moose,2023-2024,2023,Calf,Male,4957
+Moose,2023-2024,2023,Calf,Female,4811
+Moose,2023-2024,2023,Yearling,Male,3990
+Moose,2023-2024,2023,Yearling,Female,2649
+Moose,2023-2024,2023,Older,Male,5705
+Moose,2023-2024,2023,Older,Female,3891
+Moose,2024-2025,2024,Calf,Male,5174
+Moose,2024-2025,2024,Calf,Female,4911
+Moose,2024-2025,2024,Yearling,Male,3924
+Moose,2024-2025,2024,Yearling,Female,2595
+Moose,2024-2025,2024,Older,Male,5692
+Moose,2024-2025,2024,Older,Female,4088
+Moose,2025-2026,2025,Calf,Male,5347
+Moose,2025-2026,2025,Calf,Female,5110
+Moose,2025-2026,2025,Yearling,Male,3912
+Moose,2025-2026,2025,Yearling,Female,2602
+Moose,2025-2026,2025,Older,Male,5644
+Moose,2025-2026,2025,Older,Female,3994
+Red deer,1986-1987,1986,Calf,Male,984
+Red deer,1986-1987,1986,Calf,Female,801
+Red deer,1986-1987,1986,Yearling,Male,1490
+Red deer,1986-1987,1986,Yearling,Female,827
+Red deer,1986-1987,1986,Older,Male,2987
+Red deer,1986-1987,1986,Older,Female,2643
+Red deer,1987-1988,1987,Calf,Male,938
+Red deer,1987-1988,1987,Calf,Female,720
+Red deer,1987-1988,1987,Yearling,Male,1679
+Red deer,1987-1988,1987,Yearling,Female,862
+Red deer,1987-1988,1987,Older,Male,2896
+Red deer,1987-1988,1987,Older,Female,2407
+Red deer,1988-1989,1988,Calf,Male,1105
+Red deer,1988-1989,1988,Calf,Female,820
+Red deer,1988-1989,1988,Yearling,Male,2090
+Red deer,1988-1989,1988,Yearling,Female,949
+Red deer,1988-1989,1988,Older,Male,3074
+Red deer,1988-1989,1988,Older,Female,2356
+Red deer,1989-1990,1989,Calf,Male,973
+Red deer,1989-1990,1989,Calf,Female,720
+Red deer,1989-1990,1989,Yearling,Male,2080
+Red deer,1989-1990,1989,Yearling,Female,851
+Red deer,1989-1990,1989,Older,Male,2978
+Red deer,1989-1990,1989,Older,Female,2151
+Red deer,1990-1991,1990,Calf,Male,1004
+Red deer,1990-1991,1990,Calf,Female,778
+Red deer,1990-1991,1990,Yearling,Male,2048
+Red deer,1990-1991,1990,Yearling,Female,762
+Red deer,1990-1991,1990,Older,Male,3176
+Red deer,1990-1991,1990,Older,Female,2143
+Red deer,1991-1992,1991,Calf,Male,1066
+Red deer,1991-1992,1991,Calf,Female,843
+Red deer,1991-1992,1991,Yearling,Male,2318
+Red deer,1991-1992,1991,Yearling,Female,930
+Red deer,1991-1992,1991,Older,Male,3505
+Red deer,1991-1992,1991,Older,Female,2328
+Red deer,1992-1993,1992,Calf,Male,1276
+Red deer,1992-1993,1992,Calf,Female,1069
+Red deer,1992-1993,1992,Yearling,Male,2637
+Red deer,1992-1993,1992,Yearling,Female,907
+Red deer,1992-1993,1992,Older,Male,4153
+Red deer,1992-1993,1992,Older,Female,2858
+Red deer,1993-1994,1993,Calf,Male,1610
+Red deer,1993-1994,1993,Calf,Female,1365
+Red deer,1993-1994,1993,Yearling,Male,2817
+Red deer,1993-1994,1993,Yearling,Female,1135
+Red deer,1993-1994,1993,Older,Male,4376
+Red deer,1993-1994,1993,Older,Female,3500
+Red deer,1994-1995,1994,Calf,Male,1789
+Red deer,1994-1995,1994,Calf,Female,1635
+Red deer,1994-1995,1994,Yearling,Male,2877
+Red deer,1994-1995,1994,Yearling,Female,1383
+Red deer,1994-1995,1994,Older,Male,4656
+Red deer,1994-1995,1994,Older,Female,4040
+Red deer,1995-1996,1995,Calf,Male,2018
+Red deer,1995-1996,1995,Calf,Female,1801
+Red deer,1995-1996,1995,Yearling,Male,3130
+Red deer,1995-1996,1995,Yearling,Female,1637
+Red deer,1995-1996,1995,Older,Male,5032
+Red deer,1995-1996,1995,Older,Female,4237
+Red deer,1996-1997,1996,Calf,Male,2113
+Red deer,1996-1997,1996,Calf,Female,1826
+Red deer,1996-1997,1996,Yearling,Male,3339
+Red deer,1996-1997,1996,Yearling,Female,1621
+Red deer,1996-1997,1996,Older,Male,5092
+Red deer,1996-1997,1996,Older,Female,4052
+Red deer,1997-1998,1997,Calf,Male,2610
+Red deer,1997-1998,1997,Calf,Female,2310
+Red deer,1997-1998,1997,Yearling,Male,3884
+Red deer,1997-1998,1997,Yearling,Female,2121
+Red deer,1997-1998,1997,Older,Male,5379
+Red deer,1997-1998,1997,Older,Female,4922
+Red deer,1998-1999,1998,Calf,Male,2637
+Red deer,1998-1999,1998,Calf,Female,2364
+Red deer,1998-1999,1998,Yearling,Male,3894
+Red deer,1998-1999,1998,Yearling,Female,2168
+Red deer,1998-1999,1998,Older,Male,5642
+Red deer,1998-1999,1998,Older,Female,4931
+Red deer,1999-2000,1999,Calf,Male,2658
+Red deer,1999-2000,1999,Calf,Female,2326
+Red deer,1999-2000,1999,Yearling,Male,4191
+Red deer,1999-2000,1999,Yearling,Female,2283
+Red deer,1999-2000,1999,Older,Male,5517
+Red deer,1999-2000,1999,Older,Female,5088
+Red deer,2000-2001,2000,Calf,Male,2676
+Red deer,2000-2001,2000,Calf,Female,2353
+Red deer,2000-2001,2000,Yearling,Male,4171
+Red deer,2000-2001,2000,Yearling,Female,2466
+Red deer,2000-2001,2000,Older,Male,5781
+Red deer,2000-2001,2000,Older,Female,5087
+Red deer,2001-2002,2001,Calf,Male,2806
+Red deer,2001-2002,2001,Calf,Female,2571
+Red deer,2001-2002,2001,Yearling,Male,4375
+Red deer,2001-2002,2001,Yearling,Female,2506
+Red deer,2001-2002,2001,Older,Male,6130
+Red deer,2001-2002,2001,Older,Female,5211
+Red deer,2002-2003,2002,Calf,Male,3014
+Red deer,2002-2003,2002,Calf,Female,2742
+Red deer,2002-2003,2002,Yearling,Male,4484
+Red deer,2002-2003,2002,Yearling,Female,2850
+Red deer,2002-2003,2002,Older,Male,6032
+Red deer,2002-2003,2002,Older,Female,5411
+Red deer,2003-2004,2003,Calf,Male,3044
+Red deer,2003-2004,2003,Calf,Female,2855
+Red deer,2003-2004,2003,Yearling,Male,4503
+Red deer,2003-2004,2003,Yearling,Female,3141
+Red deer,2003-2004,2003,Older,Male,6277
+Red deer,2003-2004,2003,Older,Female,5375
+Red deer,2004-2005,2004,Calf,Male,3203
+Red deer,2004-2005,2004,Calf,Female,2896
+Red deer,2004-2005,2004,Yearling,Male,4515
+Red deer,2004-2005,2004,Yearling,Female,3411
+Red deer,2004-2005,2004,Older,Male,6222
+Red deer,2004-2005,2004,Older,Female,5649
+Red deer,2005-2006,2005,Calf,Male,3290
+Red deer,2005-2006,2005,Calf,Female,3105
+Red deer,2005-2006,2005,Yearling,Male,4866
+Red deer,2005-2006,2005,Yearling,Female,3743
+Red deer,2005-2006,2005,Older,Male,6516
+Red deer,2005-2006,2005,Older,Female,6115
+Red deer,2006-2007,2006,Calf,Male,3504
+Red deer,2006-2007,2006,Calf,Female,3290
+Red deer,2006-2007,2006,Yearling,Male,5071
+Red deer,2006-2007,2006,Yearling,Female,4083
+Red deer,2006-2007,2006,Older,Male,6975
+Red deer,2006-2007,2006,Older,Female,6250
+Red deer,2007-2008,2007,Calf,Male,4239
+Red deer,2007-2008,2007,Calf,Female,3865
+Red deer,2007-2008,2007,Yearling,Male,5428
+Red deer,2007-2008,2007,Yearling,Female,4559
+Red deer,2007-2008,2007,Older,Male,7443
+Red deer,2007-2008,2007,Older,Female,7112
+Red deer,2008-2009,2008,Calf,Male,4549
+Red deer,2008-2009,2008,Calf,Female,4266
+Red deer,2008-2009,2008,Yearling,Male,5853
+Red deer,2008-2009,2008,Yearling,Female,4995
+Red deer,2008-2009,2008,Older,Male,7923
+Red deer,2008-2009,2008,Older,Female,8100
+Red deer,2009-2010,2009,Calf,Male,4890
+Red deer,2009-2010,2009,Calf,Female,4571
+Red deer,2009-2010,2009,Yearling,Male,5874
+Red deer,2009-2010,2009,Yearling,Female,5549
+Red deer,2009-2010,2009,Older,Male,8261
+Red deer,2009-2010,2009,Older,Female,8564
+Red deer,2010-2011,2010,Calf,Male,5191
+Red deer,2010-2011,2010,Calf,Female,4838
+Red deer,2010-2011,2010,Yearling,Male,6069
+Red deer,2010-2011,2010,Yearling,Female,5703
+Red deer,2010-2011,2010,Older,Male,8269
+Red deer,2010-2011,2010,Older,Female,9073
+Red deer,2011-2012,2011,Calf,Male,4825
+Red deer,2011-2012,2011,Calf,Female,4389
+Red deer,2011-2012,2011,Yearling,Male,5852
+Red deer,2011-2012,2011,Yearling,Female,5401
+Red deer,2011-2012,2011,Older,Male,8106
+Red deer,2011-2012,2011,Older,Female,8256
+Red deer,2012-2013,2012,Calf,Male,4536
+Red deer,2012-2013,2012,Calf,Female,4290
+Red deer,2012-2013,2012,Yearling,Male,6233
+Red deer,2012-2013,2012,Yearling,Female,5008
+Red deer,2012-2013,2012,Older,Male,7322
+Red deer,2012-2013,2012,Older,Female,7642
+Red deer,2013-2014,2013,Calf,Male,4715
+Red deer,2013-2014,2013,Calf,Female,4298
+Red deer,2013-2014,2013,Yearling,Male,6739
+Red deer,2013-2014,2013,Yearling,Female,5494
+Red deer,2013-2014,2013,Older,Male,7401
+Red deer,2013-2014,2013,Older,Female,7555
+Red deer,2014-2015,2014,Calf,Male,4638
+Red deer,2014-2015,2014,Calf,Female,4136
+Red deer,2014-2015,2014,Yearling,Male,6646
+Red deer,2014-2015,2014,Yearling,Female,5278
+Red deer,2014-2015,2014,Older,Male,7287
+Red deer,2014-2015,2014,Older,Female,7155
+Red deer,2015-2016,2015,Calf,Male,4448
+Red deer,2015-2016,2015,Calf,Female,4054
+Red deer,2015-2016,2015,Yearling,Male,6155
+Red deer,2015-2016,2015,Yearling,Female,4761
+Red deer,2015-2016,2015,Older,Male,7234
+Red deer,2015-2016,2015,Older,Female,7066
+Red deer,2016-2017,2016,Calf,Male,5169
+Red deer,2016-2017,2016,Calf,Female,4723
+Red deer,2016-2017,2016,Yearling,Male,7293
+Red deer,2016-2017,2016,Yearling,Female,5443
+Red deer,2016-2017,2016,Older,Male,7663
+Red deer,2016-2017,2016,Older,Female,7482
+Red deer,2017-2018,2017,Calf,Male,5986
+Red deer,2017-2018,2017,Calf,Female,5548
+Red deer,2017-2018,2017,Yearling,Male,7854
+Red deer,2017-2018,2017,Yearling,Female,5978
+Red deer,2017-2018,2017,Older,Male,8467
+Red deer,2017-2018,2017,Older,Female,8723
+Red deer,2018-2019,2018,Calf,Male,6210
+Red deer,2018-2019,2018,Calf,Female,5994
+Red deer,2018-2019,2018,Yearling,Male,7615
+Red deer,2018-2019,2018,Yearling,Female,6687
+Red deer,2018-2019,2018,Older,Male,8270
+Red deer,2018-2019,2018,Older,Female,9044
+Red deer,2019-2020,2019,Calf,Male,6954
+Red deer,2019-2020,2019,Calf,Female,6536
+Red deer,2019-2020,2019,Yearling,Male,7792
+Red deer,2019-2020,2019,Yearling,Female,6973
+Red deer,2019-2020,2019,Older,Male,8457
+Red deer,2019-2020,2019,Older,Female,9733
+Red deer,2020-2021,2020,Calf,Male,7517
+Red deer,2020-2021,2020,Calf,Female,7119
+Red deer,2020-2021,2020,Yearling,Male,8372
+Red deer,2020-2021,2020,Yearling,Female,7686
+Red deer,2020-2021,2020,Older,Male,8853
+Red deer,2020-2021,2020,Older,Female,10501
+Red deer,2021-2022,2021,Calf,Male,8235
+Red deer,2021-2022,2021,Calf,Female,7768
+Red deer,2021-2022,2021,Yearling,Male,8596
+Red deer,2021-2022,2021,Yearling,Female,8235
+Red deer,2021-2022,2021,Older,Male,9059
+Red deer,2021-2022,2021,Older,Female,10947
+Red deer,2022-2023,2022,Calf,Male,8072
+Red deer,2022-2023,2022,Calf,Female,7554
+Red deer,2022-2023,2022,Yearling,Male,7550
+Red deer,2022-2023,2022,Yearling,Female,7210
+Red deer,2022-2023,2022,Older,Male,8393
+Red deer,2022-2023,2022,Older,Female,10673
+Red deer,2023-2024,2023,Calf,Male,8829
+Red deer,2023-2024,2023,Calf,Female,7985
+Red deer,2023-2024,2023,Yearling,Male,8234
+Red deer,2023-2024,2023,Yearling,Female,8053
+Red deer,2023-2024,2023,Older,Male,8606
+Red deer,2023-2024,2023,Older,Female,10796
+Red deer,2024-2025,2024,Calf,Male,9349
+Red deer,2024-2025,2024,Calf,Female,8678
+Red deer,2024-2025,2024,Yearling,Male,8544
+Red deer,2024-2025,2024,Yearling,Female,8109
+Red deer,2024-2025,2024,Older,Male,8585
+Red deer,2024-2025,2024,Older,Female,10951
+Red deer,2025-2026,2025,Calf,Male,8428
+Red deer,2025-2026,2025,Calf,Female,7836
+Red deer,2025-2026,2025,Yearling,Male,8199
+Red deer,2025-2026,2025,Yearling,Female,7645
+Red deer,2025-2026,2025,Older,Male,8054
+Red deer,2025-2026,2025,Older,Female,9986
+Wild reindeer,1986-1987,1986,Calf,Male,780
+Wild reindeer,1986-1987,1986,Calf,Female,584
+Wild reindeer,1986-1987,1986,Yearling,Male,888
+Wild reindeer,1986-1987,1986,Yearling,Female,515
+Wild reindeer,1986-1987,1986,Older,Male,1485
+Wild reindeer,1986-1987,1986,Older,Female,2454
+Wild reindeer,1987-1988,1987,Calf,Male,947
+Wild reindeer,1987-1988,1987,Calf,Female,698
+Wild reindeer,1987-1988,1987,Yearling,Male,1000
+Wild reindeer,1987-1988,1987,Yearling,Female,577
+Wild reindeer,1987-1988,1987,Older,Male,1605
+Wild reindeer,1987-1988,1987,Older,Female,2820
+Wild reindeer,1988-1989,1988,Calf,Male,1106
+Wild reindeer,1988-1989,1988,Calf,Female,841
+Wild reindeer,1988-1989,1988,Yearling,Male,1109
+Wild reindeer,1988-1989,1988,Yearling,Female,649
+Wild reindeer,1988-1989,1988,Older,Male,1937
+Wild reindeer,1988-1989,1988,Older,Female,3097
+Wild reindeer,1989-1990,1989,Calf,Male,1030
+Wild reindeer,1989-1990,1989,Calf,Female,881
+Wild reindeer,1989-1990,1989,Yearling,Male,968
+Wild reindeer,1989-1990,1989,Yearling,Female,543
+Wild reindeer,1989-1990,1989,Older,Male,1489
+Wild reindeer,1989-1990,1989,Older,Female,3077
+Wild reindeer,1990-1991,1990,Calf,Male,1226
+Wild reindeer,1990-1991,1990,Calf,Female,1029
+Wild reindeer,1990-1991,1990,Yearling,Male,1145
+Wild reindeer,1990-1991,1990,Yearling,Female,635
+Wild reindeer,1990-1991,1990,Older,Male,1957
+Wild reindeer,1990-1991,1990,Older,Female,3694
+Wild reindeer,1991-1992,1991,Calf,Male,1083
+Wild reindeer,1991-1992,1991,Calf,Female,908
+Wild reindeer,1991-1992,1991,Yearling,Male,975
+Wild reindeer,1991-1992,1991,Yearling,Female,529
+Wild reindeer,1991-1992,1991,Older,Male,2161
+Wild reindeer,1991-1992,1991,Older,Female,3203
+Wild reindeer,1992-1993,1992,Calf,Male,851
+Wild reindeer,1992-1993,1992,Calf,Female,745
+Wild reindeer,1992-1993,1992,Yearling,Male,844
+Wild reindeer,1992-1993,1992,Yearling,Female,396
+Wild reindeer,1992-1993,1992,Older,Male,1791
+Wild reindeer,1992-1993,1992,Older,Female,1887
+Wild reindeer,1993-1994,1993,Calf,Male,873
+Wild reindeer,1993-1994,1993,Calf,Female,740
+Wild reindeer,1993-1994,1993,Yearling,Male,791
+Wild reindeer,1993-1994,1993,Yearling,Female,355
+Wild reindeer,1993-1994,1993,Older,Male,1872
+Wild reindeer,1993-1994,1993,Older,Female,1994
+Wild reindeer,1994-1995,1994,Calf,Male,845
+Wild reindeer,1994-1995,1994,Calf,Female,709
+Wild reindeer,1994-1995,1994,Yearling,Male,835
+Wild reindeer,1994-1995,1994,Yearling,Female,365
+Wild reindeer,1994-1995,1994,Older,Male,1739
+Wild reindeer,1994-1995,1994,Older,Female,2088
+Wild reindeer,1995-1996,1995,Calf,Male,1051
+Wild reindeer,1995-1996,1995,Calf,Female,938
+Wild reindeer,1995-1996,1995,Yearling,Male,816
+Wild reindeer,1995-1996,1995,Yearling,Female,398
+Wild reindeer,1995-1996,1995,Older,Male,1849
+Wild reindeer,1995-1996,1995,Older,Female,2725
+Wild reindeer,1996-1997,1996,Calf,Male,1255
+Wild reindeer,1996-1997,1996,Calf,Female,1121
+Wild reindeer,1996-1997,1996,Yearling,Male,926
+Wild reindeer,1996-1997,1996,Yearling,Female,517
+Wild reindeer,1996-1997,1996,Older,Male,2288
+Wild reindeer,1996-1997,1996,Older,Female,3288
+Wild reindeer,1997-1998,1997,Calf,Male,1148
+Wild reindeer,1997-1998,1997,Calf,Female,1042
+Wild reindeer,1997-1998,1997,Yearling,Male,1030
+Wild reindeer,1997-1998,1997,Yearling,Female,560
+Wild reindeer,1997-1998,1997,Older,Male,2062
+Wild reindeer,1997-1998,1997,Older,Female,3337
+Wild reindeer,1998-1999,1998,Calf,Male,1349
+Wild reindeer,1998-1999,1998,Calf,Female,1225
+Wild reindeer,1998-1999,1998,Yearling,Male,963
+Wild reindeer,1998-1999,1998,Yearling,Female,475
+Wild reindeer,1998-1999,1998,Older,Male,2088
+Wild reindeer,1998-1999,1998,Older,Female,3661
+Wild reindeer,1999-2000,1999,Calf,Male,1162
+Wild reindeer,1999-2000,1999,Calf,Female,1062
+Wild reindeer,1999-2000,1999,Yearling,Male,1018
+Wild reindeer,1999-2000,1999,Yearling,Female,449
+Wild reindeer,1999-2000,1999,Older,Male,2176
+Wild reindeer,1999-2000,1999,Older,Female,3125
+Wild reindeer,2000-2001,2000,Calf,Male,975
+Wild reindeer,2000-2001,2000,Calf,Female,890
+Wild reindeer,2000-2001,2000,Yearling,Male,740
+Wild reindeer,2000-2001,2000,Yearling,Female,332
+Wild reindeer,2000-2001,2000,Older,Male,2071
+Wild reindeer,2000-2001,2000,Older,Female,2623
+Wild reindeer,2001-2002,2001,Calf,Male,1033
+Wild reindeer,2001-2002,2001,Calf,Female,897
+Wild reindeer,2001-2002,2001,Yearling,Male,704
+Wild reindeer,2001-2002,2001,Yearling,Female,305
+Wild reindeer,2001-2002,2001,Older,Male,1710
+Wild reindeer,2001-2002,2001,Older,Female,2327
+Wild reindeer,2002-2003,2002,Calf,Male,1029
+Wild reindeer,2002-2003,2002,Calf,Female,857
+Wild reindeer,2002-2003,2002,Yearling,Male,638
+Wild reindeer,2002-2003,2002,Yearling,Female,252
+Wild reindeer,2002-2003,2002,Older,Male,1737
+Wild reindeer,2002-2003,2002,Older,Female,2104
+Wild reindeer,2003-2004,2003,Calf,Male,640
+Wild reindeer,2003-2004,2003,Calf,Female,657
+Wild reindeer,2003-2004,2003,Yearling,Male,400
+Wild reindeer,2003-2004,2003,Yearling,Female,177
+Wild reindeer,2003-2004,2003,Older,Male,1187
+Wild reindeer,2003-2004,2003,Older,Female,1356
+Wild reindeer,2004-2005,2004,Calf,Male,627
+Wild reindeer,2004-2005,2004,Calf,Female,513
+Wild reindeer,2004-2005,2004,Yearling,Male,344
+Wild reindeer,2004-2005,2004,Yearling,Female,158
+Wild reindeer,2004-2005,2004,Older,Male,1071
+Wild reindeer,2004-2005,2004,Older,Female,1182
+Wild reindeer,2005-2006,2005,Calf,Male,647
+Wild reindeer,2005-2006,2005,Calf,Female,532
+Wild reindeer,2005-2006,2005,Yearling,Male,443
+Wild reindeer,2005-2006,2005,Yearling,Female,248
+Wild reindeer,2005-2006,2005,Older,Male,1567
+Wild reindeer,2005-2006,2005,Older,Female,1380
+Wild reindeer,2006-2007,2006,Calf,Male,648
+Wild reindeer,2006-2007,2006,Calf,Female,604
+Wild reindeer,2006-2007,2006,Yearling,Male,473
+Wild reindeer,2006-2007,2006,Yearling,Female,219
+Wild reindeer,2006-2007,2006,Older,Male,1536
+Wild reindeer,2006-2007,2006,Older,Female,1611
+Wild reindeer,2007-2008,2007,Calf,Male,698
+Wild reindeer,2007-2008,2007,Calf,Female,615
+Wild reindeer,2007-2008,2007,Yearling,Male,395
+Wild reindeer,2007-2008,2007,Yearling,Female,197
+Wild reindeer,2007-2008,2007,Older,Male,1279
+Wild reindeer,2007-2008,2007,Older,Female,1486
+Wild reindeer,2008-2009,2008,Calf,Male,769
+Wild reindeer,2008-2009,2008,Calf,Female,669
+Wild reindeer,2008-2009,2008,Yearling,Male,503
+Wild reindeer,2008-2009,2008,Yearling,Female,235
+Wild reindeer,2008-2009,2008,Older,Male,1233
+Wild reindeer,2008-2009,2008,Older,Female,1746
+Wild reindeer,2009-2010,2009,Calf,Male,810
+Wild reindeer,2009-2010,2009,Calf,Female,679
+Wild reindeer,2009-2010,2009,Yearling,Male,463
+Wild reindeer,2009-2010,2009,Yearling,Female,225
+Wild reindeer,2009-2010,2009,Older,Male,1288
+Wild reindeer,2009-2010,2009,Older,Female,1633
+Wild reindeer,2010-2011,2010,Calf,Male,809
+Wild reindeer,2010-2011,2010,Calf,Female,727
+Wild reindeer,2010-2011,2010,Yearling,Male,549
+Wild reindeer,2010-2011,2010,Yearling,Female,264
+Wild reindeer,2010-2011,2010,Older,Male,1314
+Wild reindeer,2010-2011,2010,Older,Female,1784
+Wild reindeer,2011-2012,2011,Calf,Male,848
+Wild reindeer,2011-2012,2011,Calf,Female,673
+Wild reindeer,2011-2012,2011,Yearling,Male,564
+Wild reindeer,2011-2012,2011,Yearling,Female,272
+Wild reindeer,2011-2012,2011,Older,Male,1316
+Wild reindeer,2011-2012,2011,Older,Female,1750
+Wild reindeer,2012-2013,2012,Calf,Male,785
+Wild reindeer,2012-2013,2012,Calf,Female,701
+Wild reindeer,2012-2013,2012,Yearling,Male,596
+Wild reindeer,2012-2013,2012,Yearling,Female,299
+Wild reindeer,2012-2013,2012,Older,Male,1348
+Wild reindeer,2012-2013,2012,Older,Female,1722
+Wild reindeer,2013-2014,2013,Calf,Male,1054
+Wild reindeer,2013-2014,2013,Calf,Female,930
+Wild reindeer,2013-2014,2013,Yearling,Male,655
+Wild reindeer,2013-2014,2013,Yearling,Female,408
+Wild reindeer,2013-2014,2013,Older,Male,1854
+Wild reindeer,2013-2014,2013,Older,Female,2239
+Wild reindeer,2014-2015,2014,Calf,Male,1106
+Wild reindeer,2014-2015,2014,Calf,Female,1030
+Wild reindeer,2014-2015,2014,Yearling,Male,730
+Wild reindeer,2014-2015,2014,Yearling,Female,405
+Wild reindeer,2014-2015,2014,Older,Male,1834
+Wild reindeer,2014-2015,2014,Older,Female,2839
+Wild reindeer,2015-2016,2015,Calf,Male,876
+Wild reindeer,2015-2016,2015,Calf,Female,784
+Wild reindeer,2015-2016,2015,Yearling,Male,732
+Wild reindeer,2015-2016,2015,Yearling,Female,368
+Wild reindeer,2015-2016,2015,Older,Male,1568
+Wild reindeer,2015-2016,2015,Older,Female,2181
+Wild reindeer,2016-2017,2016,Calf,Male,877
+Wild reindeer,2016-2017,2016,Calf,Female,830
+Wild reindeer,2016-2017,2016,Yearling,Male,552
+Wild reindeer,2016-2017,2016,Yearling,Female,283
+Wild reindeer,2016-2017,2016,Older,Male,1414
+Wild reindeer,2016-2017,2016,Older,Female,2173
+Wild reindeer,2017-2018,2017,Calf,Male,782
+Wild reindeer,2017-2018,2017,Calf,Female,663
+Wild reindeer,2017-2018,2017,Yearling,Male,458
+Wild reindeer,2017-2018,2017,Yearling,Female,294
+Wild reindeer,2017-2018,2017,Older,Male,1643
+Wild reindeer,2017-2018,2017,Older,Female,1675
+Wild reindeer,2018-2019,2018,Calf,Male,612
+Wild reindeer,2018-2019,2018,Calf,Female,532
+Wild reindeer,2018-2019,2018,Yearling,Male,315
+Wild reindeer,2018-2019,2018,Yearling,Female,223
+Wild reindeer,2018-2019,2018,Older,Male,1350
+Wild reindeer,2018-2019,2018,Older,Female,1124
+Wild reindeer,2019-2020,2019,Calf,Male,609
+Wild reindeer,2019-2020,2019,Calf,Female,540
+Wild reindeer,2019-2020,2019,Yearling,Male,248
+Wild reindeer,2019-2020,2019,Yearling,Female,161
+Wild reindeer,2019-2020,2019,Older,Male,2161
+Wild reindeer,2019-2020,2019,Older,Female,1019
+Wild reindeer,2020-2021,2020,Calf,Male,571
+Wild reindeer,2020-2021,2020,Calf,Female,584
+Wild reindeer,2020-2021,2020,Yearling,Male,347
+Wild reindeer,2020-2021,2020,Yearling,Female,256
+Wild reindeer,2020-2021,2020,Older,Male,1592
+Wild reindeer,2020-2021,2020,Older,Female,1376
+Wild reindeer,2021-2022,2021,Calf,Male,908
+Wild reindeer,2021-2022,2021,Calf,Female,840
+Wild reindeer,2021-2022,2021,Yearling,Male,365
+Wild reindeer,2021-2022,2021,Yearling,Female,242
+Wild reindeer,2021-2022,2021,Older,Male,1495
+Wild reindeer,2021-2022,2021,Older,Female,1791
+Wild reindeer,2022-2023,2022,Calf,Male,838
+Wild reindeer,2022-2023,2022,Calf,Female,796
+Wild reindeer,2022-2023,2022,Yearling,Male,286
+Wild reindeer,2022-2023,2022,Yearling,Female,251
+Wild reindeer,2022-2023,2022,Older,Male,1366
+Wild reindeer,2022-2023,2022,Older,Female,1558
+Wild reindeer,2023-2024,2023,Calf,Male,538
+Wild reindeer,2023-2024,2023,Calf,Female,522
+Wild reindeer,2023-2024,2023,Yearling,Male,187
+Wild reindeer,2023-2024,2023,Yearling,Female,120
+Wild reindeer,2023-2024,2023,Older,Male,1287
+Wild reindeer,2023-2024,2023,Older,Female,839
+Wild reindeer,2024-2025,2024,Calf,Male,536
+Wild reindeer,2024-2025,2024,Calf,Female,512
+Wild reindeer,2024-2025,2024,Yearling,Male,156
+Wild reindeer,2024-2025,2024,Yearling,Female,130
+Wild reindeer,2024-2025,2024,Older,Male,1173
+Wild reindeer,2024-2025,2024,Older,Female,762
+Wild reindeer,2025-2026,2025,Calf,Male,717
+Wild reindeer,2025-2026,2025,Calf,Female,611
+Wild reindeer,2025-2026,2025,Yearling,Male,198
+Wild reindeer,2025-2026,2025,Yearling,Female,140
+Wild reindeer,2025-2026,2025,Older,Male,1284
+Wild reindeer,2025-2026,2025,Older,Female,901
+Wild reindeer,2026-2027,2026,Calf,Male,719
+Wild reindeer,2026-2027,2026,Calf,Female,647
+Wild reindeer,2026-2027,2026,Yearling,Male,213
+Wild reindeer,2026-2027,2026,Yearling,Female,188
+Wild reindeer,2026-2027,2026,Older,Male,1128
+Wild reindeer,2026-2027,2026,Older,Female,1114

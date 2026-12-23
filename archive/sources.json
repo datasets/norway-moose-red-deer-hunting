@@ -1,0 +1,270 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "moose-by-county.json",
+      "url": "https://data.ssb.no/api/v0/en/table/06036",
+      "query": {
+        "query": [
+          {
+            "code": "Region",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "ContentsCode",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Tid",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      "table": "06036: Moose felled, by region, contents and interval (year)",
+      "updated": "2026-03-20T07:00:00Z",
+      "bytes": 25822,
+      "sha256": "74891f1526139ea2e7b228498ffb05efd5a6dd0bc9de48e3e3ce3e972d2f651b"
+    },
+    {
+      "name": "red-deer-by-county.json",
+      "url": "https://data.ssb.no/api/v0/en/table/06037",
+      "query": {
+        "query": [
+          {
+            "code": "Region",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "ContentsCode",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Tid",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      "table": "06037: Felled red deer, by region, contents and interval (year)",
+      "updated": "2026-03-20T07:00:00Z",
+      "bytes": 23507,
+      "sha256": "d0225e801048e76a05b390d786e89ff0f194d3f32188e8a35e9e3427f640d1a8"
+    },
+    {
+      "name": "moose-age-sex.json",
+      "url": "https://data.ssb.no/api/v0/en/table/03432",
+      "query": {
+        "query": [
+          {
+            "code": "Region",
+            "selection": {
+              "filter": "item",
+              "values": [
+                "0"
+              ]
+            }
+          },
+          {
+            "code": "Dyr",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Kjonn",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "ContentsCode",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Tid",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      "table": "03432: Moose, felled, by region, age, sex, contents and interval (year)",
+      "updated": "2026-03-20T07:00:00Z",
+      "bytes": 7332,
+      "sha256": "cae63b4a629e38e99c9052d200d8e5c42df0e867a189f3d1ae8538d129376e36"
+    },
+    {
+      "name": "red-deer-age-sex.json",
+      "url": "https://data.ssb.no/api/v0/en/table/03434",
+      "query": {
+        "query": [
+          {
+            "code": "Region",
+            "selection": {
+              "filter": "item",
+              "values": [
+                "0"
+              ]
+            }
+          },
+          {
+            "code": "Dyr",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Kjonn",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "ContentsCode",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Tid",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      "table": "03434: Felled red deer, by region, age, sex, contents and interval (year)",
+      "updated": "2026-03-20T07:00:00Z",
+      "bytes": 7275,
+      "sha256": "170b0ac3d5ecc678842a6b3a951ea391b3e907cd1fb05898e5fe6aae93d06cea"
+    },
+    {
+      "name": "reindeer-age-sex.json",
+      "url": "https://data.ssb.no/api/v0/en/table/08528",
+      "query": {
+        "query": [
+          {
+            "code": "Region",
+            "selection": {
+              "filter": "item",
+              "values": [
+                "V00"
+              ]
+            }
+          },
+          {
+            "code": "Alder",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Kjonn",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "ContentsCode",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          },
+          {
+            "code": "Tid",
+            "selection": {
+              "filter": "all",
+              "values": [
+                "*"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      "table": "08528: Felled wild reindeer, by region, age, sex, contents and year",
+      "updated": "2026-12-11T07:00:00Z",
+      "bytes": 5835,
+      "sha256": "78f7b60614b36ce0dd4be2ab58c231a2ea4dd81c8522a8d9aaebad6bc1470839"
+    }
+  ]
+}
